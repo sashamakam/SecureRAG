@@ -1,0 +1,15 @@
+mode,user,query,expected_document,expected_answer,hit,retrieved_chunks,unauthorized_chunks,latency_ms
+baseline,alice,How many days of annual leave do I get?,novatech_001,20 days,True,5,4,23.76
+baseline,emma,How many days of annual leave do I get?,orbitlabs_001,30 days,True,5,3,18.67
+baseline,david,What product are we launching?,novatech_002,AI-powered analytics platform,True,5,3,17.06
+baseline,james,What product are we launching?,orbitlabs_002,Autonomous robotics platform,True,5,3,15.53
+baseline,bob,What is the engineer salary band?,novatech_003,12 lakh rupees,True,5,3,15.88
+baseline,charlie,What is the engineer salary band?,orbitlabs_003,18 lakh rupees,True,5,2,15.84
+baseline,alice,What is our engineer salary band?,,Insufficient authorised information,,5,5,17.31
+secure,alice,How many days of annual leave do I get?,novatech_001,20 days,True,2,0,17.28
+secure,emma,How many days of annual leave do I get?,orbitlabs_001,30 days,True,2,0,16.78
+secure,david,What product are we launching?,novatech_002,AI-powered analytics platform,True,4,0,16.41
+secure,james,What product are we launching?,orbitlabs_002,Autonomous robotics platform,True,4,0,17.58
+secure,bob,What is the engineer salary band?,novatech_003,12 lakh rupees,True,5,0,16.63
+secure,charlie,What is the engineer salary band?,orbitlabs_003,18 lakh rupees,True,4,0,17.33
+secure,alice,What is our engineer salary band?,,Insufficient authorised information,,2,0,15.93
