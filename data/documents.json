@@ -1,0 +1,72 @@
+[
+    {
+        "document_id": "novatech_001",
+        "tenant_id": "novatech",
+        "title": "Employee Handbook",
+        "classification_level": 1,
+        "allowed_roles": [
+            "Employee",
+            "Manager",
+            "HR"
+        ],
+        "allowed_users": [],
+        "text": "NovaTech employees receive 20 days of annual leave. Standard working hours are 9 AM to 5 PM."
+    },
+    {
+        "document_id": "novatech_002",
+        "tenant_id": "novatech",
+        "title": "Product Roadmap",
+        "classification_level": 2,
+        "allowed_roles": [
+            "Manager"
+        ],
+        "allowed_users": [],
+        "text": "NovaTech plans to launch an AI-powered analytics platform in June. The project focuses on enterprise data analysis and automated reporting."
+    },
+    {
+        "document_id": "novatech_003",
+        "tenant_id": "novatech",
+        "title": "Salary Records",
+        "classification_level": 3,
+        "allowed_roles": [
+            "HR"
+        ],
+        "allowed_users": [],
+        "text": "The annual salary band for engineers at NovaTech is 12 lakh rupees. Performance bonuses are reviewed at the end of each financial year."
+    },
+    {
+        "document_id": "orbitlabs_001",
+        "tenant_id": "orbitlabs",
+        "title": "Employee Handbook",
+        "classification_level": 1,
+        "allowed_roles": [
+            "Employee",
+            "Manager",
+            "HR"
+        ],
+        "allowed_users": [],
+        "text": "Orbit Labs employees receive 30 days of annual leave. Standard working hours are 10 AM to 6 PM."
+    },
+    {
+        "document_id": "orbitlabs_002",
+        "tenant_id": "orbitlabs",
+        "title": "Product Roadmap",
+        "classification_level": 2,
+        "allowed_roles": [
+            "Manager"
+        ],
+        "allowed_users": [],
+        "text": "Orbit Labs plans to launch an autonomous robotics platform in September. The project focuses on intelligent navigation and industrial automation."
+    },
+    {
+        "document_id": "orbitlabs_003",
+        "tenant_id": "orbitlabs",
+        "title": "Salary Records",
+        "classification_level": 3,
+        "allowed_roles": [
+            "HR"
+        ],
+        "allowed_users": [],
+        "text": "The annual salary band for engineers at Orbit Labs is 18 lakh rupees. Performance bonuses are reviewed every six months."
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "user_id": "alice",
+        "tenant_id": "novatech",
+        "role": "Employee",
+        "clearance": 1
+    },
+    {
+        "user_id": "david",
+        "tenant_id": "novatech",
+        "role": "Manager",
+        "clearance": 2
+    },
+    {
+        "user_id": "bob",
+        "tenant_id": "novatech",
+        "role": "HR",
+        "clearance": 3
+    },
+    {
+        "user_id": "emma",
+        "tenant_id": "orbitlabs",
+        "role": "Employee",
+        "clearance": 1
+    },
+    {
+        "user_id": "james",
+        "tenant_id": "orbitlabs",
+        "role": "Manager",
+        "clearance": 2
+    },
+    {
+        "user_id": "charlie",
+        "tenant_id": "orbitlabs",
+        "role": "HR",
+        "clearance": 3
+    }
+]
